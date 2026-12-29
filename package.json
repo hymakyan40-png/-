@@ -1,0 +1,16 @@
+{
+  "name": "extreme-racing-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile-first 3D browser racing game with optional online rooms",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
